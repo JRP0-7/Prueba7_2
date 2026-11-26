@@ -57,14 +57,6 @@ public class RestauranteManager {
         return getCode(0);
     }
 
-    /* Formato productos.bin: un registro por producto
-    * int categoria (posicion en el enum Categorias)
-    * int codigo
-    * String nombre
-    * double precio
-    * Plato: String dieta / Bebida: int size (posicion en SizeBebidas) / Postre: boolean gluten
-    * */
-
     private void escribirProducto(Productos p) throws IOException{
         rProd.writeInt(p.getCategoria().ordinal());
         rProd.writeInt(p.getCodigo());
